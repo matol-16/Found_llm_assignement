@@ -113,7 +113,7 @@ if __name__ == "__main__":
     
     #Grokking
     
-    run_dir="/users/eleves-b/2023/mathias.ollu/repos/Found_llm_assignement/handout/run_grokking_5"
+    run_dir="/users/eleves-b/2023/mathias.ollu/repos/Found_llm_assignement/handout/run_grokking_20"
 
     cfg= ModelConfig()
     cfg.d_model=16
@@ -123,22 +123,24 @@ if __name__ == "__main__":
     cfg.attn_window=2  # 0: each codon attends to itself and all previous codons; w > 0: to itself and the w - 1 previous ones
     cfg.rope_base = 10000.0
     
-    N_optim_steps= 10000
+    N_optim_steps= 2000
     # N_optim_steps=20
-    batch_size=256
+    batch_size=128
     batch_size_val=1000
     
     test_split_size=3000
     
-    N_eval = 200 #eval every 500 steps. Also used for checkpointing
+    N_eval = 50 #eval every 500 steps. Also used for checkpointing
     
-    max_lr = 1e-4
-    min_lr = 1e-5
-    warmup_steps = 400
+    max_lr = 1e-3
+    min_lr = 1e-6
+    warmup_steps = 500
     
-    seed = 0
+    seed = 5
     
-    weight_decay=1.5
+    weight_decay=2.5
+    beta_1=0.90
+    beta_2=0.999
     
     generator = torch.Generator().manual_seed(seed)
     
@@ -171,7 +173,7 @@ if __name__ == "__main__":
     
     #setup optimizer and scheduler
 
-    optimizer = torch.optim.AdamW(model.parameters(), lr=max_lr, weight_decay=weight_decay)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=max_lr,betas=(beta_1, beta_2), weight_decay=weight_decay)
 
     # I use linear warmup + cosine decay as in GPT-2
     warmup_scheduler = torch.optim.lr_scheduler.LinearLR(
