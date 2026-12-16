@@ -1,8 +1,8 @@
 {
  "codon_length": 5,
- "synonyms": [],
+ "synonyms": [["AAACA", "ACCCU"], ["AAGUA", "CGAGY"], ["AAYYC", "UGYAG"], ["AAYYU", "GAGGY"], ["ACAAY", "UAACY"], ["ACGUA", "GUAAA"], ["AGAGY", "AGGCA"], ["AGCCG", "CCYYU"], ["AGCCU", "YYUGG"], ["AGUUY", "UCYAC"], ["AGYAA", "GUUYY"], ["AGYYC", "AUGYY"], ["AUACA", "UUAUY"], ["AUCCY", "YUGCU"], ["AUCYC", "CUAYY"], ["AUCYY", "UUCAU"], ["AUYCC", "GYUUG"], ["AUYYU", "CUGAY"], ["AYUGU", "UUUYA"], ["AYUUC", "GUGUY"], ["AYUYA", "YACGA"], ["AYYCC", "UYUCG"], ["CAAGY", "CYUUG"], ["CAAUG", "UAGCA"], ["CACUU", "YGYUC"], ["CAGAA", "GGAUC"], ["CCACG", "YGACC"], ["CCCAY", "GCGYA"], ["CGCUU", "YCUCA"], ["CGGCY", "YCYGC"], ["CGUUU", "UAYUU"], ["CUAAC", "UGCGY"], ["CUCGC", "CUUCY"], ["CUGAA", "UCGCY"], ["CUGAG", "GGCYA"], ["CUUGG", "UGYCU"], ["CYAGC", "YYCUY"], ["CYCAY", "GAGCC"], ["GACCA", "YYUCU"], ["GAUYY", "YCCCC"], ["GAYCU", "YCGGC"], ["GAYYG", "GGGCC"], ["GCCGY", "YGCYY"], ["GCCYC", "YAUGG"], ["GCGGG", "YGGCU"], ["GGAUA", "UAGGC"], ["GGGAY", "YGUAC"], ["GGGUG", "YGAAY"], ["GGYCY", "YCAYG"], ["GYAUC", "UCCAA"], ["GYAYA", "UUCGU"], ["UAAAG", "YCAAC"], ["UAGCY", "UCAAC"], ["UAYGU", "YUYYC"], ["UCAUA", "YCUGG"], ["UGUAG", "UGUGU"], ["UUGGC", "YUACA"], ["UUUUA", "YGCGU"], ["UYCYU", "YGCYC"], ["YCYAU", "YYAYU"], ["YUCAY", "YYACY"]],
  "generic": {
-  "accuracy_by_window": {"1": null, "2": null, "3": null, "full": null}
+  "accuracy_by_window": {"1": 1.0, "2": 0.0175, "3": 1.0, "full": 1.0}
  },
  "focused": {
   "memorization_step": null,
